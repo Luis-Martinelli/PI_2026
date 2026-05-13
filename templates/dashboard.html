@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SG LUBRI — Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/dashboard.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="sidebar__profile">
+        <div class="sidebar__avatar" role="img" aria-label="Avatar de Luis">L</div>
+        <div class="sidebar__profile-text">
+          <span class="sidebar__name">Luis</span>
+          <span class="sidebar__role">Administrador</span>
+        </div>
+        <button type="button" class="sidebar__menu-dots" aria-label="Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="12" r="1.5" fill="currentColor"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/><circle cx="19" cy="12" r="1.5" fill="currentColor"/></svg>
+        </button>
+      </div>
+
+      <nav class="sidebar__nav" aria-label="Principal">
+        <a href="#" class="nav-link nav-link--active" data-nav>
+          <span class="nav-link__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span>
+          Dashboard
+        </a>
+        <a href="#" class="nav-link" data-nav>
+          <span class="nav-link__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
+          Manutenções
+        </a>
+        <a href="#" class="nav-link" data-nav>
+          <span class="nav-link__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.2 0-.3 0-.5.1C3.9 6.6 3 7.8 3 9v10c0 1.1.9 2 2 2h1"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg></span>
+          Veículos
+        </a>
+        <a href="#" class="nav-link" data-nav>
+          <span class="nav-link__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></span>
+          Estoque
+        </a>
+        <a href="#" class="nav-link" data-nav>
+          <span class="nav-link__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></span>
+          Relatório
+        </a>
+        <a href="#" class="nav-link" data-nav>
+          <span class="nav-link__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span>
+          Calendário
+        </a>
+      </nav>
+
+      <div class="sidebar__divider"></div>
+      <nav class="sidebar__nav sidebar__nav--secondary" aria-label="Conta">
+        <a href="#" class="nav-link" data-nav>
+          <span class="nav-link__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>
+          Perfil
+        </a>
+        <a href="#" class="nav-link" data-nav>
+          <span class="nav-link__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg></span>
+          Configurações
+        </a>
+      </nav>
+    </aside>
+
+    <div class="main-wrap">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand__logo" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M20 6l1.2 2.2 2.5.4 1.1 2.1 2.4-.8 2 1.7-.3 2.5 1.7 1.8-1.7 1.8.3 2.5-2 1.7-2.4-.8-1.1 2.1-2.5.4L20 34l-1.2-2.2-2.5-.4-1.1-2.1-2.4.8-2-1.7.3-2.5-1.7-1.8 1.7-1.8-.3-2.5 2-1.7 2.4.8 1.1-2.1 2.5-.4L20 6z"
+                stroke="#26a69a"
+                stroke-width="1.6"
+                fill="none"
+              />
+              <path
+                d="M20 12c-3.5 2.5-6 6-6 10.5a6 6 0 0 0 12 0c0-4.5-2.5-8-6-10.5z"
+                fill="#26a69a"
+                opacity="0.9"
+              />
+            </svg>
+          </div>
+          <div class="brand__text">
+            <span class="brand__title">SG LUBRI</span>
+            <span class="brand__subtitle">SISTEMA DE GESTÃO DE LUBRIFICANTES</span>
+          </div>
+        </div>
+
+        <div class="search">
+          <svg class="search__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          <input type="search" class="search__input" placeholder="Pesquisar" aria-label="Pesquisar" />
+        </div>
+
+        <button type="button" class="notify" aria-label="Notificações">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+          <span class="notify__dot" aria-hidden="true"></span>
+        </button>
+      </header>
+
+      <main class="content">
+        <section class="cards" aria-label="Resumo">
+          <article class="stat-card">
+            <h2 class="stat-card__title">Total de produtos</h2>
+            <p class="stat-card__value">197</p>
+          </article>
+          <article class="stat-card">
+            <h2 class="stat-card__title">Estoque baixo</h2>
+            <p class="stat-card__value">3</p>
+          </article>
+          <article class="stat-card">
+            <h2 class="stat-card__title">Troca próxima do Vencimento</h2>
+            <p class="stat-card__value">2</p>
+            <p class="stat-card__hint">Veículos</p>
+          </article>
+          <article class="stat-card">
+            <h2 class="stat-card__title">Produtos próximo do vencimento</h2>
+            <p class="stat-card__value">2</p>
+
+          </article>
+        </section>
+
+        <section class="panel panel--chart">
+          <div class="panel__head">
+            <h2 class="panel__title">Consumo por mês</h2>
+            <label class="select-wrap">
+              <span class="visually-hidden">Período</span>
+              <select id="chartPeriod" class="select">
+                <option value="current" selected>Mês Atual</option>
+                <option value="year">Ano completo</option>
+                <option value="q4">Último trimestre</option>
+              </select>
+            </label>
+          </div>
+          <div class="chart-box">
+            <canvas id="consumptionChart" height="280" aria-label="Gráfico de consumo mensal"></canvas>
+          </div>
+        </section>
+
+        <section class="panel panel--table">
+          <div class="panel__head">
+            <h2 class="panel__title">Estoque</h2>
+            <button type="button" class="btn-filter" id="btnFilter">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+              Filtrar
+            </button>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Produto</th>
+                  <th>Aplicação</th>
+                  <th>Tipo</th>
+                  <th>Viscosidade</th>
+                  <th>Categoria</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="stockTableBody">
+                <tr data-status="normal">
+                  <td>Óleo 15W40</td>
+                  <td>Caminhões</td>
+                  <td>Sintético</td>
+                  <td>SAE 15W40</td>
+                  <td>SAE 15W40</td>
+                  <td><span class="badge badge--normal">Normal</span></td>
+                </tr>
+                <tr data-status="critico">
+                  <td>Graxa EP2</td>
+                  <td>Máquinas</td>
+                  <td>Graxa</td>
+                  <td>NLGI 2</td>
+                  <td>Lubrificação Geral</td>
+                  <td><span class="badge badge--critico">Crítico</span></td>
+                </tr>
+                <tr data-status="baixo">
+                  <td>Fluido de Freio</td>
+                  <td>Veículos Leves</td>
+                  <td>Sintético</td>
+                  <td>DOT 4</td>
+                  <td>Sistema de Freio</td>
+                  <td><span class="badge badge--baixo">Baixo</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="filter-hint" id="filterHint" role="status" aria-live="polite"></p>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="/js/dashboard.js"></script>
+</body>
+</html>
